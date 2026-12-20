@@ -1,4 +1,4 @@
-# clean-zed-themes
+# Dark Aesthettc Zed IDE Theme
 
 Minimal dark theme for [Zed](https://zed.dev): near-black background, soft violet for functions and strings, pink accent.
 
